@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Asistan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="mode-toggle">🌙</button>
+
+    <div class="container">
+        <div class="main-panel">
+            <div class="hero-section">
+                <h2 id="saat">00:00</h2>
+                <h1 id="karsilama">İyi Geceler, Hoş Geldin!</h1>
+                <p id="tarih">9 Ocak 2026 Cuma</p>
+            </div>
+            
+            <div class="card quote-card">
+                <p id="soz">"Zorluklar başarının değerini artırır."</p>
+                <small id="yazar">- Horace</small>
+            </div>
+        </div>
+
+        <div class="side-panel">
+            
+            <div class="card weather-card">
+                <h3>🌤️ Hava Durumu</h3>
+                <div class="input-group">
+                    <select id="sehirSecimi">
+                        <option value="Antalya">Antalya</option>
+                        <option value="Istanbul">İstanbul</option>
+                        <option value="Ankara">Ankara</option>
+                    </select>
+                    <button onclick="havaDurumuGetir()" id="ara-btn">Ara</button>
+                </div>
+
+                <div id="favoriSehirler"></div>
+
+                <button onclick="konumBul()" class="location-btn">📍 Konumumu Bul</button>
+
+                <div class="weather-display" id="hava-sonuc">
+                    <h2 id="sehirAdi">Şehir</h2>
+                    <h1 id="sicaklik">--°C</h1>
+                    <p id="durum">Yükleniyor...</p>
+                </div>
+            </div>
+
+            <div class="card todo-card">
+                <h3>📝 Yapılacaklar</h3>
+                <div class="input-group">
+                    <input type="text" id="gorevInput" placeholder="Görev yaz...">
+                    <button onclick="gorevEkle()" id="ekle-btn">Ekle</button>
+                </div>
+                <ul id="gorevListesi"></ul>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
